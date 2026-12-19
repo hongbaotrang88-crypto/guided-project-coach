@@ -37,13 +37,13 @@
 直接对你正在用的 AI 助手说：
 
 ```text
-帮我安装这个 skill：https://github.com/<你的GitHub用户名>/guided-project-coach
+帮我安装这个 skill：https://github.com/hongbaotrang88-crypto/guided-project-coach
 ```
 
 ### 方式二：命令行安装（多工具共用一份）
 
 ```bash
-git clone https://github.com/<你的GitHub用户名>/guided-project-coach.git ~/.agents/skills/guided-project-coach
+git clone https://github.com/hongbaotrang88-crypto/guided-project-coach.git ~/.agents/skills/guided-project-coach
 
 # 如果同时用 Claude Code，可建一条软链接共用同一份：
 mkdir -p ~/.claude/skills && ln -sfn ~/.agents/skills/guided-project-coach ~/.claude/skills/guided-project-coach

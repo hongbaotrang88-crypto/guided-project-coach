@@ -5,6 +5,8 @@
 [![Works With](https://img.shields.io/badge/Works%20With-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex-111111.svg)](#安装方式)
 [![Companion](https://img.shields.io/badge/Optional%20Companion-agent--cast-f59e0b.svg)](#生态联动与致谢)
 
+![guided-project-coach 5 步项目实战教练](./assets/social-preview.png)
+
 > **专治 AI 编程“越改越乱、改崩回不去”——给新手和个人开发者的 5 步防翻车项目教练 Skill。**
 >
 > *A beginner-friendly, 5-stage engineering coach skill for AI coding agents: Git safety net → 4-element spec → optional multi-model review → evidence-based verification → plain-language debrief.*

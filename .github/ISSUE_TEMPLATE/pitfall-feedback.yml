@@ -1,0 +1,43 @@
+name: 🚧 踩坑反馈 / 新增护栏建议
+description: 记录你用 AI 做真实项目时踩过的坑，帮我们把护栏补进下一版 Skill
+title: "[护栏建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢一起把 `guided-project-coach` 越磨越顺手！简单填下面 3 项就行，不用写长文。
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 发生在哪一关？
+      options:
+        - 第 1 关：摸底 & Git 安全气囊
+        - 第 2 关：4 要素需求简报
+        - 第 3 关：多模型把关（agent-cast）
+        - 第 4 关：小步落地 & 证据验收
+        - 第 5 关：大白话复盘
+        - 安装 / 触发环节
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: 发生了什么翻车或卡点？
+      placeholder: 例如：项目里有超大视频文件没写进 .gitignore；或者 AI 没跑测试就说改好了……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你希望下一版 Skill 怎么帮新手兜底？
+      placeholder: 例如：在第 1 关默认把 *.mp4、*.mov 加进忽略建议里
+    validations:
+      required: false
+  - type: input
+    id: tool
+    attributes:
+      label: 你用的 AI 编程工具（选填）
+      placeholder: 例如：Antigravity / Claude Code / Codex / Cursor
+    validations:
+      required: false

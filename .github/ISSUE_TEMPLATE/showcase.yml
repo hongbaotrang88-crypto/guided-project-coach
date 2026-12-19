@@ -1,0 +1,19 @@
+name: 💡 使用案例 / 经验分享
+description: 晒一晒你用这套 5 步流程做出来的小工具或改进灵感
+title: "[实战分享] "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: project
+    attributes:
+      label: 你用这套流程做了什么项目？
+      placeholder: 简单描述你的项目或小工具（注意隐藏敏感路径、密钥和隐私数据）
+    validations:
+      required: true
+  - type: textarea
+    id: takeaway
+    attributes:
+      label: 哪一关对你最有帮助？
+      placeholder: 例如：第 1 关先写 .gitignore 避开了大坑 / 第 4 关浏览器验收帮我抓出了真实 Bug
+    validations:
+      required: false
